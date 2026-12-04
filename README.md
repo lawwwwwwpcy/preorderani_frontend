@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PreOrderAni
 
 Farmer-to-consumer pre-order marketplace built with Nuxt 3, Vue 3, TypeScript, and Pinia. The frontend connects to the
@@ -113,3 +114,6 @@ server/api/               Reserved for Nuxt server endpoints
 
 Run `npm run typecheck` and `npm run build`. For end-to-end checks, use a staging backend and verify registration/login,
 session restoration, harvest creation, pre-order status transitions, and payment-record creation with test data.
+=======
+# preorderani_frontend
+>>>>>>> 4bf3db9e9df0fa2959fa404e260aca1f620c96f6
